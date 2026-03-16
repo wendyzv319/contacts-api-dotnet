@@ -59,20 +59,25 @@ contacts-api-dotnet
 
 ## Backend (.NET Core)
 
-### 1. Restaure os pacotes:
+### 1. Acesse a pasta do backend:
+```bash
+cd Contacts.Api
+```
+
+### 2. Restaure os pacotes:
 
 ```bash
 dotnet restore
 ```
 
-### 2. Execute as migrações e crie o banco:
+### 3. Execute as migrações e crie o banco:
 
 ```bash
 dotnet ef migrations add InitialCreate
 dotnet ef database update
 ```
 
-### 3. Execute a aplicação:
+### 4. Execute a aplicação:
 
 ```bash
 dotnet run
